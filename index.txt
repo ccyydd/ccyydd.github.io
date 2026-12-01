@@ -2,7 +2,7 @@
 2:I[7555,[],""]
 3:I[1295,[],""]
 4:I[6874,["345","static/chunks/app/not-found-d8ee607a24b0dfe2.js"],""]
-5:I[2864,["141","static/chunks/141-9fbeb18ffac2c1c5.js","167","static/chunks/167-28f3aa177d8aeeaa.js","974","static/chunks/app/page-4ea07d9158fcabf5.js"],"default"]
+5:I[2864,["141","static/chunks/141-9fbeb18ffac2c1c5.js","167","static/chunks/167-3d2abc21fa3e7bdb.js","974","static/chunks/app/page-4ea07d9158fcabf5.js"],"default"]
 6:I[9665,[],"MetadataBoundary"]
 8:I[9665,[],"OutletBoundary"]
 b:I[4911,[],"AsyncMetadataOutlet"]
